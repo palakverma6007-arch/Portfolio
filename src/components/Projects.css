@@ -1,0 +1,20 @@
+.projects {
+  background: var(--color-bg);
+  position: relative;
+}
+
+.projects__featured {
+  margin-bottom: 32px;
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 480px) {
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
