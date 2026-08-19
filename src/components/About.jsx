@@ -26,13 +26,15 @@ export default function About() {
         <div className="about__grid">
           {/* Left — Avatar & Quick Facts */}
           <div className="about__left reveal">
-            {/* Avatar */}
-            <div className="about__avatar-wrap" aria-hidden="true">
-              <div className="about__avatar">
-                <div className="about__avatar-initials">PV</div>
+            {/* Profile Avatar & Status */}
+            <div className="about__profile" aria-hidden="true">
+              <div className="about__avatar-wrap">
+                <div className="about__avatar">
+                  <div className="about__avatar-initials">PV</div>
+                </div>
+                <div className="about__avatar-ring" />
+                <div className="about__avatar-glow" />
               </div>
-              <div className="about__avatar-ring" />
-              <div className="about__avatar-glow" />
               {/* Status badge */}
               <div className="about__status">
                 <span className="about__status-dot" />
